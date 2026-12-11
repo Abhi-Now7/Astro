@@ -66,6 +66,7 @@
       "sameAs": [
         "https://playo.co/venues/thoraipakkam/astro-9-sports-arena-thoraipakkam-chennai",
         "https://open.turftown.in/chennai/sports-venue/astro-9-sportsarena-pickleball-okkiyam-thoraipakkam-pickleball",
+        "https://open.turftown.in/chennai/sports-venue/astro-9-sports-arena-okkiyam-thoraipakkam-cricket",
         "https://share.google/aZ85yoVDJSuOiWOzQ",
         "https://maps.app.goo.gl/tD3Rn6UcGSWTa3XV8"
       ],
@@ -109,7 +110,7 @@
         {
           "@type": "Question",
           "name": "How do I book a turf or pickleball court at Astro 9?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Book football, box cricket or pickleball on Playo, book the pickleball court on Turf Town, or call +91 81480 20814 for a direct booking and exclusive offers."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Book football, box cricket or pickleball on Playo or Turf Town, or call +91 81480 20814 for a direct booking and exclusive offers."}
         },
         {
           "@type": "Question",
@@ -380,6 +381,8 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 1rem)}
 .booking-card h3{font-family:var(--font-display);font-size:1.7rem;font-weight:800;text-transform:uppercase;line-height:1.05;letter-spacing:-.01em}
 .booking-card p{font-size:.88rem;color:var(--muted);line-height:1.6;flex:1}
 .booking-card .btn{width:100%;margin-top:.35rem;font-size:.875rem;padding-left:1rem;padding-right:1rem}
+.turftown-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.35rem}
+.booking-card .turftown-actions .btn{flex:1 1 auto;width:auto;margin-top:0;padding:.55rem .8rem;font-size:.8rem}
 .booking-note{font-family:var(--font-mono);font-size:.67rem;color:var(--muted);letter-spacing:.03em;text-align:center}
 .booking-footnote{text-align:center;color:var(--muted);font-size:.86rem;margin-top:1.75rem}
 .booking-footnote a{color:var(--primary);font-weight:600;transition:var(--transition)}
@@ -541,7 +544,7 @@ body{padding-bottom:0}
     <p class="hero-sub">Astro 9 Sports Arena brings floodlit football turf, box cricket and pickleball to Thoraipakkam, Chennai — 24/7 slots, zero curfew, and a surface that plays the same at 3&nbsp;AM as 3&nbsp;PM.</p>
     <div class="hero-btns">
       <a class="btn btn-primary playo-cta" href="#">Book on Playo ↗</a>
-      <a class="btn btn-turftown turftown-cta" href="#">Turf Town · Pickleball ↗</a>
+      <a class="btn btn-turftown booking-hub-cta" href="#book">Book on Turf Town</a>
       <a class="btn btn-offers phone-cta" href="#">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         Call for Offers
@@ -594,7 +597,10 @@ body{padding-bottom:0}
             <span class="spec">LED Floodlights</span>
             <span class="spec">High Netting</span>
           </div>
-          <a class="btn btn-primary btn-sm playo-cta" href="#">Book via Playo ↗</a>
+          <div class="arena-actions">
+            <a class="btn btn-primary btn-sm playo-cta" href="#">Playo ↗</a>
+            <a class="btn btn-turftown btn-sm turftown-football-cta" href="#">Turf Town ↗</a>
+          </div>
         </div>
       </div>
       <!-- Box Cricket -->
@@ -608,7 +614,10 @@ body{padding-bottom:0}
             <span class="spec">Synthetic Pitch</span>
             <span class="spec">High Clearance</span>
           </div>
-          <a class="btn btn-primary btn-sm playo-cta" href="#">Book via Playo ↗</a>
+          <div class="arena-actions">
+            <a class="btn btn-primary btn-sm playo-cta" href="#">Playo ↗</a>
+            <a class="btn btn-turftown btn-sm turftown-cricket-cta" href="#">Turf Town ↗</a>
+          </div>
         </div>
       </div>
       <!-- Pickleball -->
@@ -624,7 +633,7 @@ body{padding-bottom:0}
           </div>
           <div class="arena-actions">
             <a class="btn btn-primary btn-sm playo-cta" href="#">Playo ↗</a>
-            <a class="btn btn-turftown btn-sm turftown-cta" href="#">Turf Town ↗</a>
+            <a class="btn btn-turftown btn-sm turftown-pickleball-cta" href="#">Turf Town ↗</a>
           </div>
         </div>
       </div>
@@ -655,7 +664,7 @@ body{padding-bottom:0}
       <div class="bento-item glass-card reveal">
         <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
         <h3>Open 24/7 — Book Instantly</h3>
-        <p>No curfew, no calling ahead. Pick your slot on Playo anytime, or book pickleball on Turf Town — even at 3 AM — and the court is yours.</p>
+        <p>No curfew, no calling ahead. Pick your slot on Playo or Turf Town anytime — even at 3 AM — and the court is yours.</p>
       </div>
       <!-- Changing Rooms -->
       <div class="bento-item glass-card reveal">
@@ -712,7 +721,7 @@ body{padding-bottom:0}
     </div>
     <div class="booking-actions reveal">
       <a class="btn btn-primary playo-cta" href="#">Book on Playo ↗</a>
-      <a class="btn btn-turftown turftown-cta" href="#">Turf Town · Pickleball ↗</a>
+      <a class="btn btn-turftown booking-hub-cta" href="#book">Book on Turf Town</a>
       <a class="btn btn-offers phone-cta" href="#">Call for Offers</a>
     </div>
   </div>
@@ -724,7 +733,7 @@ body{padding-bottom:0}
     <div class="reveal">
       <div class="section-label">Choose Your Route</div>
       <h2 class="section-title">Three Ways to Book</h2>
-      <p class="section-sub">Playo covers all three sports. Turf Town is the app route for pickleball. Or call the arena directly for exclusive turf booking offers in Thoraipakkam.</p>
+      <p class="section-sub">Playo covers all three sports. Turf Town lets you book the exact football, box cricket or pickleball court. Or call the arena directly for exclusive turf booking offers in Thoraipakkam.</p>
     </div>
     <div class="booking-grid">
       <!-- Playo -->
@@ -744,15 +753,19 @@ body{padding-bottom:0}
       <!-- Turf Town -->
       <article class="booking-card booking-card--turftown glass-card reveal">
         <div class="booking-head">
-          <span class="booking-tag">TURF TOWN · PICKLEBALL</span>
+          <span class="booking-tag">TURF TOWN</span>
           <span class="booking-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></svg>
           </span>
         </div>
-        <h3>Pickleball, In-App</h3>
-        <p>Book the pickleball court through the Turf Town app — quick, familiar, and built for fast-paced rally sessions. For football or box cricket, use Playo or call the arena.</p>
-        <a class="btn btn-turftown turftown-cta" href="#">Open Turf Town ↗</a>
-        <span class="booking-note">Pickleball court bookings</span>
+        <h3>Pick Your Sport</h3>
+        <p>Book the exact football turf, box cricket ground or pickleball court on Turf Town — quick, familiar, and built for fast bookings.</p>
+        <div class="turftown-actions">
+          <a class="btn btn-turftown turftown-football-cta" href="#">Football ↗</a>
+          <a class="btn btn-turftown turftown-cricket-cta" href="#">Box Cricket ↗</a>
+          <a class="btn btn-turftown turftown-pickleball-cta" href="#">Pickleball ↗</a>
+        </div>
+        <span class="booking-note">Football · Box Cricket · Pickleball</span>
       </article>
 
       <!-- Direct line -->
@@ -800,7 +813,7 @@ body{padding-bottom:0}
       </details>
       <details class="faq-item glass-card">
         <summary>How do I book a turf or pickleball court at Astro 9?<span class="faq-icon" aria-hidden="true"></span></summary>
-        <div class="faq-answer"><div><p>Book football, box cricket or pickleball on Playo, book the pickleball court on Turf Town, or call <a class="phone-cta" href="#">+91 81480 20814</a> for a direct booking and exclusive offers. <a href="#book">Compare all booking options →</a></p></div></div>
+        <div class="faq-answer"><div><p>Book football, box cricket or pickleball on Playo or Turf Town, or call <a class="phone-cta" href="#">+91 81480 20814</a> for a direct booking and exclusive offers. <a href="#book">Compare all booking options →</a></p></div></div>
       </details>
       <details class="faq-item glass-card">
         <summary>Does Astro 9 offer turf booking offers or discounts?<span class="faq-icon" aria-hidden="true"></span></summary>
@@ -934,7 +947,10 @@ body{padding-bottom:0}
 
   /* ── Central booking links ── */
   const PLAYO_BOOKING_URL = "https://playo.co/venues/thoraipakkam/astro-9-sports-arena-thoraipakkam-chennai";
-  const TURFTOWN_BOOKING_URL = "https://open.turftown.in/chennai/sports-venue/astro-9-sportsarena-pickleball-okkiyam-thoraipakkam-pickleball";
+  /* Turf Town cricket listing — also used for football, per the booking setup */
+  const TURFTOWN_CRICKET_URL = "https://open.turftown.in/chennai/sports-venue/astro-9-sports-arena-okkiyam-thoraipakkam-cricket";
+  const TURFTOWN_FOOTBALL_URL = TURFTOWN_CRICKET_URL;
+  const TURFTOWN_PICKLEBALL_URL = "https://open.turftown.in/chennai/sports-venue/astro-9-sportsarena-pickleball-okkiyam-thoraipakkam-pickleball";
   const ARENA_PHONE = "+918148020814";
 
   function bindLink(selector, href, isExternal){
@@ -950,7 +966,9 @@ body{padding-bottom:0}
     });
   }
   bindLink(".playo-cta", PLAYO_BOOKING_URL, true);
-  bindLink(".turftown-cta", TURFTOWN_BOOKING_URL, true);
+  bindLink(".turftown-football-cta", TURFTOWN_FOOTBALL_URL, true);
+  bindLink(".turftown-cricket-cta", TURFTOWN_CRICKET_URL, true);
+  bindLink(".turftown-pickleball-cta", TURFTOWN_PICKLEBALL_URL, true);
   bindLink(".phone-cta", "tel:" + ARENA_PHONE, false);
 
   /* ── Navbar scroll state ── */
